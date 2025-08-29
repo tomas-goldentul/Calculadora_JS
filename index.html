@@ -1,37 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles/style.cs">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>Document</title>
 </head>
+
 <body>
-    <script src="js/script.js"></script>
-    <div id="pad" style="display: none;">
-        <input type="text" id="pad-display" readonly />
+
+  <div>
+    <h1 id="display">
+      <h1>
         <div id="numpad">
-          <button class="num-key" data-value="1">1</button>
-          <button class="num-key" data-value="2">2</button>
-          <button class="num-key" data-value="3">3</button>
-          <button class="num-key" data-value="4">4</button>
-          <button class="num-key" data-value="5">5</button>
-          <button class="num-key" data-value="6">6</button>
-          <button class="num-key" data-value="7">7</button>
-          <button class="num-key" data-value="8">8</button>
-          <button class="num-key" data-value="9">9</button>
-          <button id="clear">C</button>
-          <button id="borrar">B</button>
-          <button class="num-key" data-value="0">0</button>
-          <button id="submit">S</button>
-          <button id="suma">+</button>
-          <button id="resta">-</button>
-          <button id="multiplicacion">x</button>
-          <button id="division">%</button>
-          <button id="answer">M</button>
-          <button id="guardaransw">M+</button>
-          <button id="igual">=</button>
         </div>
-      </div>
+  </div>
+
+
+  <section class="layout">
+    <div> <button class="num-key" data-value="1" onclick="numKeys(this)">1</button>
+    </div>
+    <div> <button class="num-key" data-value="2" onclick="numKeys(this)">2</button>
+    </div>
+    <div> <button class="num-key" data-value="3" onclick="numKeys(this)">3</button>
+    </div>
+    <div> <button class="num-key" data-value="4" onclick="numKeys(this)">4</button>
+    </div>
+    <div> <button class="num-key" data-value="5" onclick="numKeys(this)">5</button>
+    </div>
+    <div> <button class="num-key" data-value="6" onclick="numKeys(this)">6</button>
+    </div>
+    <div> <button class="num-key" data-value="7" onclick="numKeys(this)">7</button>
+    </div>
+    <div> <button class="num-key" data-value="8" onclick="numKeys(this)">8</button>
+    </div>
+    <div> <button class="num-key" data-value="9" onclick="numKeys(this)">9</button>
+    </div>
+    <div> <button id="clear" onclick="borrarTodo()">C </button>
+    </div>
+
+    <div> 
+    
+      <button class="num-key" data-value="0" onclick="numKeys(this)">0</button>
+    </div>
+    <div> 
+      <button id="borrar" onclick="borrar()">B</button>
+      
+    </div>
+    <div> <button id="suma">+</button>
+    </div>
+    <div> <button id="resta">-</button>
+    </div>
+    <div> <button id="multiplicacion">x</button>
+    </div>
+    <div> <button id="division">%</button>
+    </div>
+    <div> <button id="answer" onclick="answer()">M</button>
+    </div>
+    <div> <button id="guardaransw" onclick="guardarHistorial()">M+</button>
+    </div>
+    <div> <button id="igual">=</button>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
+<script src="js/script.js"></script>
+
 </html>

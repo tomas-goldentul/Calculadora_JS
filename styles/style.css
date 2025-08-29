@@ -1,0 +1,18 @@
+.layout {
+    width: 60%;
+  
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 10%;
+    margin-left: 25%
+  }
+  .layout button{
+    width: 40%;
+    padding: 8%;
+    font-size: 200%;
+  }
+  .layout div:last-child button{
+    width: 244%;
+  }
